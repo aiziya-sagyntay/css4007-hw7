@@ -1,0 +1,248 @@
+method,item,stage,metric,paper_result,program_result,difference,matches,explanation
+Model-based,A/hit,transition to B,count,2.0,2,0.0,True,Exact match
+Model-based,A/hit,transition to B,pair_count,3.0,3,0.0,True,Exact match
+Model-based,A/hit,transition to B,probability,0.6666666666666666,0.6666666666666666,0.0,True,Exact match
+Model-based,A/hit,transition to B,mean_reward,0.0,0.0,0.0,True,Exact match
+Model-based,A/hit,transition to END,count,1.0,1,0.0,True,Exact match
+Model-based,A/hit,transition to END,pair_count,3.0,3,0.0,True,Exact match
+Model-based,A/hit,transition to END,probability,0.3333333333333333,0.3333333333333333,0.0,True,Exact match
+Model-based,A/hit,transition to END,mean_reward,-1.0,-1.0,0.0,True,Exact match
+Model-based,B/stick,transition to END,count,2.0,2,0.0,True,Exact match
+Model-based,B/stick,transition to END,pair_count,2.0,2,0.0,True,Exact match
+Model-based,B/stick,transition to END,probability,1.0,1.0,0.0,True,Exact match
+Model-based,B/stick,transition to END,mean_reward,0.0,0.0,0.0,True,Exact match
+Model-based,C/hit,transition to D,count,1.0,1,0.0,True,Exact match
+Model-based,C/hit,transition to D,pair_count,1.0,1,0.0,True,Exact match
+Model-based,C/hit,transition to D,probability,1.0,1.0,0.0,True,Exact match
+Model-based,C/hit,transition to D,mean_reward,0.0,0.0,0.0,True,Exact match
+Model-based,D/hit,transition to E,count,1.0,1,0.0,True,Exact match
+Model-based,D/hit,transition to E,pair_count,1.0,1,0.0,True,Exact match
+Model-based,D/hit,transition to E,probability,1.0,1.0,0.0,True,Exact match
+Model-based,D/hit,transition to E,mean_reward,0.0,0.0,0.0,True,Exact match
+Model-based,E/stick,transition to END,count,1.0,1,0.0,True,Exact match
+Model-based,E/stick,transition to END,pair_count,1.0,1,0.0,True,Exact match
+Model-based,E/stick,transition to END,probability,1.0,1.0,0.0,True,Exact match
+Model-based,E/stick,transition to END,mean_reward,0.0,0.0,0.0,True,Exact match
+Model-based,A,sweep 1,value,-0.3333333333333333,-0.3333333333333333,0.0,True,Exact match
+Model-based,B,sweep 1,value,0.0,0.0,0.0,True,Exact match
+Model-based,C,sweep 1,value,0.0,0.0,0.0,True,Exact match
+Model-based,D,sweep 1,value,0.0,0.0,0.0,True,Exact match
+Model-based,E,sweep 1,value,0.0,0.0,0.0,True,Exact match
+Model-based,A,sweep 2,value,-0.3333333333333333,-0.3333333333333333,0.0,True,Exact match
+Model-based,B,sweep 2,value,0.0,0.0,0.0,True,Exact match
+Model-based,C,sweep 2,value,0.0,0.0,0.0,True,Exact match
+Model-based,D,sweep 2,value,0.0,0.0,0.0,True,Exact match
+Model-based,E,sweep 2,value,0.0,0.0,0.0,True,Exact match
+Monte Carlo,A,game 1 step 1,return,1.0,1.0,0.0,True,Exact match
+Monte Carlo,B,game 1 step 2,return,1.0,1.0,0.0,True,Exact match
+Monte Carlo,A,game 2 step 1,return,-1.0,-1.0,0.0,True,Exact match
+Monte Carlo,C,game 3 step 1,return,0.0,0.0,0.0,True,Exact match
+Monte Carlo,D,game 3 step 2,return,0.0,0.0,0.0,True,Exact match
+Monte Carlo,E,game 3 step 3,return,0.0,0.0,0.0,True,Exact match
+Monte Carlo,A,game 4 step 1,return,-1.0,-1.0,0.0,True,Exact match
+Monte Carlo,B,game 4 step 2,return,-1.0,-1.0,0.0,True,Exact match
+Monte Carlo,A,pass 1 final,visits,3.0,3,0.0,True,Exact match
+Monte Carlo,A,pass 1 final,return_sum,-1.0,-1.0,0.0,True,Exact match
+Monte Carlo,A,pass 1 final,value,-0.3333333333333333,-0.3333333333333333,0.0,True,Exact match
+Monte Carlo,B,pass 1 final,visits,2.0,2,0.0,True,Exact match
+Monte Carlo,B,pass 1 final,return_sum,0.0,0.0,0.0,True,Exact match
+Monte Carlo,B,pass 1 final,value,0.0,0.0,0.0,True,Exact match
+Monte Carlo,C,pass 1 final,visits,1.0,1,0.0,True,Exact match
+Monte Carlo,C,pass 1 final,return_sum,0.0,0.0,0.0,True,Exact match
+Monte Carlo,C,pass 1 final,value,0.0,0.0,0.0,True,Exact match
+Monte Carlo,D,pass 1 final,visits,1.0,1,0.0,True,Exact match
+Monte Carlo,D,pass 1 final,return_sum,0.0,0.0,0.0,True,Exact match
+Monte Carlo,D,pass 1 final,value,0.0,0.0,0.0,True,Exact match
+Monte Carlo,E,pass 1 final,visits,1.0,1,0.0,True,Exact match
+Monte Carlo,E,pass 1 final,return_sum,0.0,0.0,0.0,True,Exact match
+Monte Carlo,E,pass 1 final,value,0.0,0.0,0.0,True,Exact match
+TD(0),A,pass 1 update 1,old_value,0.0,0.0,0.0,True,Exact match
+TD(0),A,pass 1 update 1,reward,0.0,0,0.0,True,Exact match
+TD(0),A,pass 1 update 1,successor_value,0.0,0.0,0.0,True,Exact match
+TD(0),A,pass 1 update 1,target,0.0,0.0,0.0,True,Exact match
+TD(0),A,pass 1 update 1,new_value,0.0,0.0,0.0,True,Exact match
+TD(0),B,pass 1 update 2,old_value,0.0,0.0,0.0,True,Exact match
+TD(0),B,pass 1 update 2,reward,1.0,1,0.0,True,Exact match
+TD(0),B,pass 1 update 2,successor_value,0.0,0.0,0.0,True,Exact match
+TD(0),B,pass 1 update 2,target,1.0,1.0,0.0,True,Exact match
+TD(0),B,pass 1 update 2,new_value,0.1,0.1,0.0,True,Exact match
+TD(0),A,pass 1 update 3,old_value,0.0,0.0,0.0,True,Exact match
+TD(0),A,pass 1 update 3,reward,-1.0,-1,0.0,True,Exact match
+TD(0),A,pass 1 update 3,successor_value,0.0,0.0,0.0,True,Exact match
+TD(0),A,pass 1 update 3,target,-1.0,-1.0,0.0,True,Exact match
+TD(0),A,pass 1 update 3,new_value,-0.1,-0.1,0.0,True,Exact match
+TD(0),C,pass 1 update 4,old_value,0.0,0.0,0.0,True,Exact match
+TD(0),C,pass 1 update 4,reward,0.0,0,0.0,True,Exact match
+TD(0),C,pass 1 update 4,successor_value,0.0,0.0,0.0,True,Exact match
+TD(0),C,pass 1 update 4,target,0.0,0.0,0.0,True,Exact match
+TD(0),C,pass 1 update 4,new_value,0.0,0.0,0.0,True,Exact match
+TD(0),D,pass 1 update 5,old_value,0.0,0.0,0.0,True,Exact match
+TD(0),D,pass 1 update 5,reward,0.0,0,0.0,True,Exact match
+TD(0),D,pass 1 update 5,successor_value,0.0,0.0,0.0,True,Exact match
+TD(0),D,pass 1 update 5,target,0.0,0.0,0.0,True,Exact match
+TD(0),D,pass 1 update 5,new_value,0.0,0.0,0.0,True,Exact match
+TD(0),E,pass 1 update 6,old_value,0.0,0.0,0.0,True,Exact match
+TD(0),E,pass 1 update 6,reward,0.0,0,0.0,True,Exact match
+TD(0),E,pass 1 update 6,successor_value,0.0,0.0,0.0,True,Exact match
+TD(0),E,pass 1 update 6,target,0.0,0.0,0.0,True,Exact match
+TD(0),E,pass 1 update 6,new_value,0.0,0.0,0.0,True,Exact match
+TD(0),A,pass 1 update 7,old_value,-0.1,-0.1,0.0,True,Exact match
+TD(0),A,pass 1 update 7,reward,0.0,0,0.0,True,Exact match
+TD(0),A,pass 1 update 7,successor_value,0.1,0.1,0.0,True,Exact match
+TD(0),A,pass 1 update 7,target,0.1,0.1,0.0,True,Exact match
+TD(0),A,pass 1 update 7,new_value,-0.08,-0.08,0.0,True,Exact match
+TD(0),B,pass 1 update 8,old_value,0.1,0.1,0.0,True,Exact match
+TD(0),B,pass 1 update 8,reward,-1.0,-1,0.0,True,Exact match
+TD(0),B,pass 1 update 8,successor_value,0.0,0.0,0.0,True,Exact match
+TD(0),B,pass 1 update 8,target,-1.0,-1.0,0.0,True,Exact match
+TD(0),B,pass 1 update 8,new_value,-0.01,-0.010000000000000009,-8.673617379884035e-18,True,Floating-point roundoff within tolerance
+TD(0),A,pass 2 update 1,old_value,-0.08,-0.08,0.0,True,Exact match
+TD(0),A,pass 2 update 1,reward,0.0,0,0.0,True,Exact match
+TD(0),A,pass 2 update 1,successor_value,-0.01,-0.010000000000000009,-8.673617379884035e-18,True,Floating-point roundoff within tolerance
+TD(0),A,pass 2 update 1,target,-0.01,-0.010000000000000009,-8.673617379884035e-18,True,Floating-point roundoff within tolerance
+TD(0),A,pass 2 update 1,new_value,-0.073,-0.07300000000000001,-1.3877787807814457e-17,True,Floating-point roundoff within tolerance
+TD(0),B,pass 2 update 2,old_value,-0.01,-0.010000000000000009,-8.673617379884035e-18,True,Floating-point roundoff within tolerance
+TD(0),B,pass 2 update 2,reward,1.0,1,0.0,True,Exact match
+TD(0),B,pass 2 update 2,successor_value,0.0,0.0,0.0,True,Exact match
+TD(0),B,pass 2 update 2,target,1.0,1.0,0.0,True,Exact match
+TD(0),B,pass 2 update 2,new_value,0.091,0.091,0.0,True,Exact match
+TD(0),A,pass 2 update 3,old_value,-0.073,-0.07300000000000001,-1.3877787807814457e-17,True,Floating-point roundoff within tolerance
+TD(0),A,pass 2 update 3,reward,-1.0,-1,0.0,True,Exact match
+TD(0),A,pass 2 update 3,successor_value,0.0,0.0,0.0,True,Exact match
+TD(0),A,pass 2 update 3,target,-1.0,-1.0,0.0,True,Exact match
+TD(0),A,pass 2 update 3,new_value,-0.1657,-0.16570000000000001,-2.7755575615628914e-17,True,Floating-point roundoff within tolerance
+TD(0),C,pass 2 update 4,old_value,0.0,0.0,0.0,True,Exact match
+TD(0),C,pass 2 update 4,reward,0.0,0,0.0,True,Exact match
+TD(0),C,pass 2 update 4,successor_value,0.0,0.0,0.0,True,Exact match
+TD(0),C,pass 2 update 4,target,0.0,0.0,0.0,True,Exact match
+TD(0),C,pass 2 update 4,new_value,0.0,0.0,0.0,True,Exact match
+TD(0),D,pass 2 update 5,old_value,0.0,0.0,0.0,True,Exact match
+TD(0),D,pass 2 update 5,reward,0.0,0,0.0,True,Exact match
+TD(0),D,pass 2 update 5,successor_value,0.0,0.0,0.0,True,Exact match
+TD(0),D,pass 2 update 5,target,0.0,0.0,0.0,True,Exact match
+TD(0),D,pass 2 update 5,new_value,0.0,0.0,0.0,True,Exact match
+TD(0),E,pass 2 update 6,old_value,0.0,0.0,0.0,True,Exact match
+TD(0),E,pass 2 update 6,reward,0.0,0,0.0,True,Exact match
+TD(0),E,pass 2 update 6,successor_value,0.0,0.0,0.0,True,Exact match
+TD(0),E,pass 2 update 6,target,0.0,0.0,0.0,True,Exact match
+TD(0),E,pass 2 update 6,new_value,0.0,0.0,0.0,True,Exact match
+TD(0),A,pass 2 update 7,old_value,-0.1657,-0.16570000000000001,-2.7755575615628914e-17,True,Floating-point roundoff within tolerance
+TD(0),A,pass 2 update 7,reward,0.0,0,0.0,True,Exact match
+TD(0),A,pass 2 update 7,successor_value,0.091,0.091,0.0,True,Exact match
+TD(0),A,pass 2 update 7,target,0.091,0.091,0.0,True,Exact match
+TD(0),A,pass 2 update 7,new_value,-0.14003,-0.14003000000000002,-2.7755575615628914e-17,True,Floating-point roundoff within tolerance
+TD(0),B,pass 2 update 8,old_value,0.091,0.091,0.0,True,Exact match
+TD(0),B,pass 2 update 8,reward,-1.0,-1,0.0,True,Exact match
+TD(0),B,pass 2 update 8,successor_value,0.0,0.0,0.0,True,Exact match
+TD(0),B,pass 2 update 8,target,-1.0,-1.0,0.0,True,Exact match
+TD(0),B,pass 2 update 8,new_value,-0.0181,-0.018100000000000005,-3.469446951953614e-18,True,Floating-point roundoff within tolerance
+Q-learning,A/hit,pass 1 update 1,old_value,0.0,0.0,0.0,True,Exact match
+Q-learning,A/hit,pass 1 update 1,reward,0.0,0,0.0,True,Exact match
+Q-learning,A/hit,pass 1 update 1,max_successor_q,0.0,0.0,0.0,True,Exact match
+Q-learning,A/hit,pass 1 update 1,target,0.0,0.0,0.0,True,Exact match
+Q-learning,A/hit,pass 1 update 1,new_value,0.0,0.0,0.0,True,Exact match
+Q-learning,B/stick,pass 1 update 2,old_value,0.0,0.0,0.0,True,Exact match
+Q-learning,B/stick,pass 1 update 2,reward,1.0,1,0.0,True,Exact match
+Q-learning,B/stick,pass 1 update 2,max_successor_q,0.0,0.0,0.0,True,Exact match
+Q-learning,B/stick,pass 1 update 2,target,1.0,1.0,0.0,True,Exact match
+Q-learning,B/stick,pass 1 update 2,new_value,0.1,0.1,0.0,True,Exact match
+Q-learning,A/hit,pass 1 update 3,old_value,0.0,0.0,0.0,True,Exact match
+Q-learning,A/hit,pass 1 update 3,reward,-1.0,-1,0.0,True,Exact match
+Q-learning,A/hit,pass 1 update 3,max_successor_q,0.0,0.0,0.0,True,Exact match
+Q-learning,A/hit,pass 1 update 3,target,-1.0,-1.0,0.0,True,Exact match
+Q-learning,A/hit,pass 1 update 3,new_value,-0.1,-0.1,0.0,True,Exact match
+Q-learning,C/hit,pass 1 update 4,old_value,0.0,0.0,0.0,True,Exact match
+Q-learning,C/hit,pass 1 update 4,reward,0.0,0,0.0,True,Exact match
+Q-learning,C/hit,pass 1 update 4,max_successor_q,0.0,0.0,0.0,True,Exact match
+Q-learning,C/hit,pass 1 update 4,target,0.0,0.0,0.0,True,Exact match
+Q-learning,C/hit,pass 1 update 4,new_value,0.0,0.0,0.0,True,Exact match
+Q-learning,D/hit,pass 1 update 5,old_value,0.0,0.0,0.0,True,Exact match
+Q-learning,D/hit,pass 1 update 5,reward,0.0,0,0.0,True,Exact match
+Q-learning,D/hit,pass 1 update 5,max_successor_q,0.0,0.0,0.0,True,Exact match
+Q-learning,D/hit,pass 1 update 5,target,0.0,0.0,0.0,True,Exact match
+Q-learning,D/hit,pass 1 update 5,new_value,0.0,0.0,0.0,True,Exact match
+Q-learning,E/stick,pass 1 update 6,old_value,0.0,0.0,0.0,True,Exact match
+Q-learning,E/stick,pass 1 update 6,reward,0.0,0,0.0,True,Exact match
+Q-learning,E/stick,pass 1 update 6,max_successor_q,0.0,0.0,0.0,True,Exact match
+Q-learning,E/stick,pass 1 update 6,target,0.0,0.0,0.0,True,Exact match
+Q-learning,E/stick,pass 1 update 6,new_value,0.0,0.0,0.0,True,Exact match
+Q-learning,A/hit,pass 1 update 7,old_value,-0.1,-0.1,0.0,True,Exact match
+Q-learning,A/hit,pass 1 update 7,reward,0.0,0,0.0,True,Exact match
+Q-learning,A/hit,pass 1 update 7,max_successor_q,0.1,0.1,0.0,True,Exact match
+Q-learning,A/hit,pass 1 update 7,target,0.1,0.1,0.0,True,Exact match
+Q-learning,A/hit,pass 1 update 7,new_value,-0.08,-0.08,0.0,True,Exact match
+Q-learning,B/stick,pass 1 update 8,old_value,0.1,0.1,0.0,True,Exact match
+Q-learning,B/stick,pass 1 update 8,reward,-1.0,-1,0.0,True,Exact match
+Q-learning,B/stick,pass 1 update 8,max_successor_q,0.0,0.0,0.0,True,Exact match
+Q-learning,B/stick,pass 1 update 8,target,-1.0,-1.0,0.0,True,Exact match
+Q-learning,B/stick,pass 1 update 8,new_value,-0.01,-0.010000000000000009,-8.673617379884035e-18,True,Floating-point roundoff within tolerance
+Q-learning,A/hit,pass 2 update 1,old_value,-0.08,-0.08,0.0,True,Exact match
+Q-learning,A/hit,pass 2 update 1,reward,0.0,0,0.0,True,Exact match
+Q-learning,A/hit,pass 2 update 1,max_successor_q,0.0,0.0,0.0,True,Exact match
+Q-learning,A/hit,pass 2 update 1,target,0.0,0.0,0.0,True,Exact match
+Q-learning,A/hit,pass 2 update 1,new_value,-0.072,-0.07200000000000001,-1.3877787807814457e-17,True,Floating-point roundoff within tolerance
+Q-learning,B/stick,pass 2 update 2,old_value,-0.01,-0.010000000000000009,-8.673617379884035e-18,True,Floating-point roundoff within tolerance
+Q-learning,B/stick,pass 2 update 2,reward,1.0,1,0.0,True,Exact match
+Q-learning,B/stick,pass 2 update 2,max_successor_q,0.0,0.0,0.0,True,Exact match
+Q-learning,B/stick,pass 2 update 2,target,1.0,1.0,0.0,True,Exact match
+Q-learning,B/stick,pass 2 update 2,new_value,0.091,0.091,0.0,True,Exact match
+Q-learning,A/hit,pass 2 update 3,old_value,-0.072,-0.07200000000000001,-1.3877787807814457e-17,True,Floating-point roundoff within tolerance
+Q-learning,A/hit,pass 2 update 3,reward,-1.0,-1,0.0,True,Exact match
+Q-learning,A/hit,pass 2 update 3,max_successor_q,0.0,0.0,0.0,True,Exact match
+Q-learning,A/hit,pass 2 update 3,target,-1.0,-1.0,0.0,True,Exact match
+Q-learning,A/hit,pass 2 update 3,new_value,-0.1648,-0.1648,0.0,True,Exact match
+Q-learning,C/hit,pass 2 update 4,old_value,0.0,0.0,0.0,True,Exact match
+Q-learning,C/hit,pass 2 update 4,reward,0.0,0,0.0,True,Exact match
+Q-learning,C/hit,pass 2 update 4,max_successor_q,0.0,0.0,0.0,True,Exact match
+Q-learning,C/hit,pass 2 update 4,target,0.0,0.0,0.0,True,Exact match
+Q-learning,C/hit,pass 2 update 4,new_value,0.0,0.0,0.0,True,Exact match
+Q-learning,D/hit,pass 2 update 5,old_value,0.0,0.0,0.0,True,Exact match
+Q-learning,D/hit,pass 2 update 5,reward,0.0,0,0.0,True,Exact match
+Q-learning,D/hit,pass 2 update 5,max_successor_q,0.0,0.0,0.0,True,Exact match
+Q-learning,D/hit,pass 2 update 5,target,0.0,0.0,0.0,True,Exact match
+Q-learning,D/hit,pass 2 update 5,new_value,0.0,0.0,0.0,True,Exact match
+Q-learning,E/stick,pass 2 update 6,old_value,0.0,0.0,0.0,True,Exact match
+Q-learning,E/stick,pass 2 update 6,reward,0.0,0,0.0,True,Exact match
+Q-learning,E/stick,pass 2 update 6,max_successor_q,0.0,0.0,0.0,True,Exact match
+Q-learning,E/stick,pass 2 update 6,target,0.0,0.0,0.0,True,Exact match
+Q-learning,E/stick,pass 2 update 6,new_value,0.0,0.0,0.0,True,Exact match
+Q-learning,A/hit,pass 2 update 7,old_value,-0.1648,-0.1648,0.0,True,Exact match
+Q-learning,A/hit,pass 2 update 7,reward,0.0,0,0.0,True,Exact match
+Q-learning,A/hit,pass 2 update 7,max_successor_q,0.091,0.091,0.0,True,Exact match
+Q-learning,A/hit,pass 2 update 7,target,0.091,0.091,0.0,True,Exact match
+Q-learning,A/hit,pass 2 update 7,new_value,-0.13922,-0.13922,0.0,True,Exact match
+Q-learning,B/stick,pass 2 update 8,old_value,0.091,0.091,0.0,True,Exact match
+Q-learning,B/stick,pass 2 update 8,reward,-1.0,-1,0.0,True,Exact match
+Q-learning,B/stick,pass 2 update 8,max_successor_q,0.0,0.0,0.0,True,Exact match
+Q-learning,B/stick,pass 2 update 8,target,-1.0,-1.0,0.0,True,Exact match
+Q-learning,B/stick,pass 2 update 8,new_value,-0.0181,-0.018100000000000005,-3.469446951953614e-18,True,Floating-point roundoff within tolerance
+TD(0),A,pass 1 final,value,-0.08,-0.08,0.0,True,Exact match
+TD(0),B,pass 1 final,value,-0.01,-0.010000000000000009,-8.673617379884035e-18,True,Floating-point roundoff within tolerance
+TD(0),C,pass 1 final,value,0.0,0.0,0.0,True,Exact match
+TD(0),D,pass 1 final,value,0.0,0.0,0.0,True,Exact match
+TD(0),E,pass 1 final,value,0.0,0.0,0.0,True,Exact match
+TD(0),A,pass 2 final,value,-0.14003,-0.14003000000000002,-2.7755575615628914e-17,True,Floating-point roundoff within tolerance
+TD(0),B,pass 2 final,value,-0.0181,-0.018100000000000005,-3.469446951953614e-18,True,Floating-point roundoff within tolerance
+TD(0),C,pass 2 final,value,0.0,0.0,0.0,True,Exact match
+TD(0),D,pass 2 final,value,0.0,0.0,0.0,True,Exact match
+TD(0),E,pass 2 final,value,0.0,0.0,0.0,True,Exact match
+Q-learning,A/stick,pass 1 final,value,0.0,0.0,0.0,True,Exact match
+Q-learning,A/hit,pass 1 final,value,-0.08,-0.08,0.0,True,Exact match
+Q-learning,B/stick,pass 1 final,value,-0.01,-0.010000000000000009,-8.673617379884035e-18,True,Floating-point roundoff within tolerance
+Q-learning,B/hit,pass 1 final,value,0.0,0.0,0.0,True,Exact match
+Q-learning,C/stick,pass 1 final,value,0.0,0.0,0.0,True,Exact match
+Q-learning,C/hit,pass 1 final,value,0.0,0.0,0.0,True,Exact match
+Q-learning,D/stick,pass 1 final,value,0.0,0.0,0.0,True,Exact match
+Q-learning,D/hit,pass 1 final,value,0.0,0.0,0.0,True,Exact match
+Q-learning,E/stick,pass 1 final,value,0.0,0.0,0.0,True,Exact match
+Q-learning,E/hit,pass 1 final,value,0.0,0.0,0.0,True,Exact match
+Q-learning,A/stick,pass 2 final,value,0.0,0.0,0.0,True,Exact match
+Q-learning,A/hit,pass 2 final,value,-0.13922,-0.13922,0.0,True,Exact match
+Q-learning,B/stick,pass 2 final,value,-0.0181,-0.018100000000000005,-3.469446951953614e-18,True,Floating-point roundoff within tolerance
+Q-learning,B/hit,pass 2 final,value,0.0,0.0,0.0,True,Exact match
+Q-learning,C/stick,pass 2 final,value,0.0,0.0,0.0,True,Exact match
+Q-learning,C/hit,pass 2 final,value,0.0,0.0,0.0,True,Exact match
+Q-learning,D/stick,pass 2 final,value,0.0,0.0,0.0,True,Exact match
+Q-learning,D/hit,pass 2 final,value,0.0,0.0,0.0,True,Exact match
+Q-learning,E/stick,pass 2 final,value,0.0,0.0,0.0,True,Exact match
+Q-learning,E/hit,pass 2 final,value,0.0,0.0,0.0,True,Exact match

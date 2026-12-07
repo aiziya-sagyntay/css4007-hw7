@@ -1,0 +1,11 @@
+state,action,count,status
+A,stick,0,unobserved
+A,hit,3,observed
+B,stick,2,observed
+B,hit,0,unobserved
+C,stick,0,unobserved
+C,hit,1,observed
+D,stick,0,unobserved
+D,hit,1,observed
+E,stick,1,observed
+E,hit,0,unobserved

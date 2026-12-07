@@ -1,0 +1,23 @@
+{
+  "python": "3.13.18",
+  "dependencies": "Python standard library only",
+  "gamma": 1.0,
+  "alpha": 0.1,
+  "initial_values": 0,
+  "model_sweeps": 2,
+  "mc_passes": 1,
+  "td_passes": 2,
+  "q_passes": 2,
+  "games": 4,
+  "transitions": 8,
+  "tolerance": 1e-12,
+  "comparisons": 247,
+  "failures": 0,
+  "max_absolute_difference": 2.7755575615628914e-17,
+  "reference_source": "Numeric Part B solution supplied in this conversation; handwritten photos have not been inspected",
+  "input_sha256": {
+    "data/paper-games.csv": "969b629f0f4727f01c4a709876e39253c48751d86a5259f39ef47ba190034a6f",
+    "data/states.csv": "0b8c53fc9bbb4b7c655e970e8d60ad392dbbfc87ed90c87056990984eda0d43a",
+    "paper_reference.csv": "e0e11c4500331d448689f9b04cdb283a15ccb76e1619468a1ca0ebe999c65fe4"
+  }
+}

@@ -1,0 +1,6 @@
+state,q_hit,q_stick,hit_observations,stick_observations,greedy_action
+A,-0.13922,0.0,3,0,stick
+B,0.0,-0.018100000000000005,0,2,hit
+C,0.0,0.0,1,0,tie: stick / hit
+D,0.0,0.0,1,0,tie: stick / hit
+E,0.0,0.0,0,1,tie: stick / hit
