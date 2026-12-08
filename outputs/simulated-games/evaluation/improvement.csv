@@ -1,0 +1,7 @@
+training_seed,evaluation_seed,policy,baseline_mean,q_mean,improvement,improved
+11,1011,q_eps2,-0.35,-0.069,0.28099999999999997,True
+11,1011,q_eps0,-0.35,-0.0798,0.2702,True
+22,1022,q_eps2,-0.3546,-0.0638,0.29080000000000006,True
+22,1022,q_eps0,-0.3546,-0.0748,0.27980000000000005,True
+33,1033,q_eps2,-0.3546,-0.0763,0.2783,True
+33,1033,q_eps0,-0.3546,-0.065,0.2896,True

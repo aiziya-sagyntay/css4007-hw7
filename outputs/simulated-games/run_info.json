@@ -1,0 +1,39 @@
+{
+  "python": "3.13.18",
+  "gymnasium": "1.4.0",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "environment": "Blackjack-v1",
+  "natural": false,
+  "sab": false,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "evaluation_seeds": [
+    1011,
+    1022,
+    1033
+  ],
+  "gamma": 1.0,
+  "alpha": 0.1,
+  "fixed_games_per_seed": 10000,
+  "checkpoints": [
+    100,
+    1000,
+    10000
+  ],
+  "q_games_per_seed_per_epsilon": 50000,
+  "epsilons": [
+    0.2,
+    0.0
+  ],
+  "evaluation_games_per_policy_per_seed": 10000,
+  "action_limit": 100,
+  "model_tolerance": 1e-06,
+  "max_model_sweeps": 10000,
+  "action_rng": "numpy.random.default_rng seeded with training/evaluation seed",
+  "script_sha256": "f297223d432775617f1bbd834a2b887e6040814be6a503adf5a0f2e193348921",
+  "last_stage": "evaluate"
+}
